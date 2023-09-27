@@ -1,4 +1,6 @@
-# Welcome to the cipher-master wiki! In this, I've tried to create a compact and reliable solution to handle compress+decompress operations on any cipher of your choice.
+# Welcome to the cipher-master wiki! 
+
+Hey!, I've tried to create a compact and reliable solution to handle compress+decompress operations on any cipher of your choice.
 
 ## What all are algorithms supported?
 *   LZMA
